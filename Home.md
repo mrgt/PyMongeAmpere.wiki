@@ -8,6 +8,7 @@ Once you have installed all the dependencies, as explained [here](InstallingDepe
 cd path/to/PyMongeAmpere/..
 mkdir PyMongeAmpere-build
 cd PyMongeAmpere-build
+git submodule update --init --recursive
 ```
 
 Configure and build:
