@@ -20,8 +20,6 @@ gedit python.rb
 Add "--enable-shared" to the args variable on line 88 in order to install the dynamic library.
 ``` sh
 brew install python
-```
-```sh 
 brew install boost-python
 ```
 If you encounter compilation problems with boost-python, you can adapt the boost.rb formula as described at the bottom of this page.
