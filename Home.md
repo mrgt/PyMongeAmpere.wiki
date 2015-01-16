@@ -6,14 +6,14 @@ First of all, you have to download [MongeAmpere](https://github.com/mrgt/MongeAm
 
 ``` sh
 git clone https://github.com/mrgt/PyMongeAmpere.git
-git clone https://github.com/mrgt/MongeAmpere.git
-(cd PyMongeAmpere && git submodule update --init --recursive)
+cd PyMongeAmpere && git submodule update --init --recursive
 ```
 
 Once you have installed all the dependencies, as explained [here](InstallingDependencies), building is rather straightforward. Create a out-of-source build folder and then configure (using cmake) and build :
 
 
 ``` sh
+cd /path/to/PyMongeAmpere/..
 mkdir PyMongeAmpere-build && cd PyMongeAmpere-build
 cmake ../PyMongeAmpere
 make
