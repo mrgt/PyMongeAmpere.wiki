@@ -2,7 +2,7 @@ Welcome to the PyMongeAmpere wiki!
 
 ## Getting started
 
-First of all, you have to download [MongeAmpere](https://github.com/mrgt/MongeAmpere). Note that it's not necessary to compile it. Then go into the same directory MongeAmpere is installed in and type in a terminal:
+First of all, you have to download [MongeAmpere](https://github.com/mrgt/MongeAmpere). Note that it's not necessary to compile it. Then go into the same directory as MongeAmpere and type in a terminal:
 
 ``` sh
 git clone https://github.com/mrgt/PyMongeAmpere.git
