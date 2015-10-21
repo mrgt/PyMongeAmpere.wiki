@@ -25,5 +25,5 @@ The directory `examples/` contains several examples on how to use the PyMongeAmp
 
 ```sh
 cd examples
-python bluenoise.py
+python /path/to/PyMongeAmpere-build/bluenoise.py
 ```
