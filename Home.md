@@ -11,13 +11,15 @@ cd PyMongeAmpere && git submodule update --init --recursive
 
 Once you have installed all the dependencies, as explained [here](InstallingDependencies), building is rather straightforward. Create a out-of-source build folder and then configure (using cmake) and build :
 
-
 ``` sh
 cd /path/to/PyMongeAmpere/..
 mkdir PyMongeAmpere-build && cd PyMongeAmpere-build
 cmake ../PyMongeAmpere
 make
 ```
+
+NB: 
++ If you encounter problem during the building step, you can use the ccmake tool, enabling you to modify easily the paths to the dependencies and the compilation options. On OSX, linking the X11 librairies may be a problem during the compilation step, you must then check (with the toggle command in ccmake) that all the X11 related paths to include and libs are the same (something like /usr/local/... or /opt/X11/).
 
 ## Examples
 
