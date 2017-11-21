@@ -1,12 +1,13 @@
 # Dependencies
 + Eigen3
 + CImg
-+ CGAL
-+ Python
++ CGAL < 4.10
++ Python 2.7
 + Boost-python
 + NumPy
 + Scipy
 + Matplotlib
++ Pillow (not in Homebrew, install via pip)
 
 ## Installing dependencies on Debian/Ubuntu
 If your distribution is sufficiently recent, you can simply use :
@@ -22,3 +23,5 @@ brew install <package-name>
 ```
 
 NB: If the compiler of the host machine doesn't support c++11, you can use the homebrew compiler chain instead. Check the instructions on the [Standalone-Installation](https://github.com/Homebrew/linuxbrew/wiki/Standalone-Installation) website.
+
+NB2: From the version 4.10 CGAL's API has changed. Unfortunately, the version available via Homebrew is too recent. See [here](https://stackoverflow.com/a/35594124/7857562) to install older verisons of CGAL.
